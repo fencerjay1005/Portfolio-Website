@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll */
+html { scroll-behavior: smooth; }
+
+/* Framer + Tailwind helpers used in Hero */
+.animation-delay-2000 { animation-delay: 2s; }
+.animation-delay-4000 { animation-delay: 4s; }
+
+/* Nice gradient line helper */
+.hr-gradient { @apply w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto; }
